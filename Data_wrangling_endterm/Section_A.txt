@@ -1,0 +1,21 @@
+1)(d) ORDER BY
+2)(b) 5
+3)(a) b can read from a
+4)(b) 9
+5)(b) 5
+6)(b) [1 5 9]
+7)(c) (2, 3)
+8)(b) 99
+9)(b) [1 2 0]
+10)(b) Only the 2nd and later copies
+11)(b) A result with the same length as df
+12)(b) A _merge column saying left_only / right_only / both
+13)(b) The index is a DatetimeIndex (or on= gives a datetime column)
+14)(b) One line per device in a different colour
+15)(b) The right plot
+16)(b) DAG Processor
+17)(b) Save it to storage (file / S3 / DB) and pass only the path via XCom
+18)(c) 2 Dec 00:00
+19)(b) The run's logical date as YYYY-MM-DD
+20)(b) Both tasks run, the other branch tasks are skipped
+
